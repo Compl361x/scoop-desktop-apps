@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "Compl361x/scoop-desktop-apps:main"
+    [String]$upstream = "Compl361x/scoop-desktop-apps:master"
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }

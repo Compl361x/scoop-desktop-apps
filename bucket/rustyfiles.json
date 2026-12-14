@@ -1,0 +1,28 @@
+{
+    "version": "1.2.2",
+    "description": "Fast file manager for Windows",
+    "homepage": "https://github.com/gelenmedya/rustyfiles",
+    "license": "MIT",
+    "notes": "Settings persist in data folder. Use Scoop for updates.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.2.2/rustyfiles-win-Portable.zip",
+            "hash": "712cb569a2acb63660fe49b4ccf4b6dcffb14174b0bc92ea2c56c2ee91f311f7"
+        }
+    },
+    "shortcuts": [
+        [
+            "rustyfiles.exe",
+            "rustyfiles"
+        ]
+    ],
+    "persist": "data",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v$version/rustyfiles-win-Portable.zip"
+            }
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "version": "0.4.48",
+    "description": "Unofficial native Discord client",
+    "homepage": "https://github.com/VRonGitHub/RustCord",
+    "license": {
+        "identifier": "PolyForm-Noncommercial-1.0.0",
+        "url": "https://github.com/VRonGitHub/RustCord/blob/main/LICENSE"
+    },
+    "notes": "Manual manifest approval only. Upstream Scoop packaging disables self-update. Account policy and security risks remain.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/VRonGitHub/RustCord/releases/download/v0.4.48/RustCordSetup-0.4.48.exe#/dl.zip",
+            "hash": "4e3281ecdfeb77bb226e678f20164cb35c8ab04c26aafdd890d683713061261c"
+        }
+    },
+    "shortcuts": [
+        [
+            "rustcord.exe",
+            "RustCord"
+        ]
+    ],
+    "pre_install": "Remove-Item \"$dir\\rustcord-uninstall.exe\" -ErrorAction SilentlyContinue"
+}
